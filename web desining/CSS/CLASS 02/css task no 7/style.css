@@ -1,0 +1,21 @@
+
+.head{
+   background-color: black ;
+   height: 50px;
+    width: 1100px;
+    padding-top: 10px;
+    padding-left: 20px;
+    margin: auto;
+    margin-top: 20px;
+}
+#home{
+    font-size: 20px;
+    color: #f08804;
+    margin-right: 100px;
+}
+.tab{
+    margin-right: 100px;
+}
+#btn{
+    background-color: #f08804;
+}
